@@ -1,0 +1,260 @@
+{
+  "Surface": {
+    "page": {
+      "$type": "color",
+      "$value": "{brand.Dark Green.600}"
+    },
+    "default": {
+      "$type": "color",
+      "$value": "{Secondary.900}"
+    },
+    "default-secondary": {
+      "$type": "color",
+      "$value": "{Neutral.700}"
+    },
+    "action": {
+      "$type": "color",
+      "$value": "{Primary.500}"
+    },
+    "action-hover": {
+      "$type": "color",
+      "$value": "{Primary.200}"
+    },
+    "action-hover-light": {
+      "$type": "color",
+      "$value": "{Primary.800}"
+    },
+    "active": {
+      "$type": "color",
+      "$value": "{Primary.700}"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{Success.800}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{Error.900}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{Warning.800}"
+    },
+    "information": {
+      "$type": "color",
+      "$value": "{Information.800}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{Neutral.700}"
+    },
+    "container": {
+      "$type": "color",
+      "$value": "{Neutral.800}"
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{Error.900}"
+    },
+    "danger-hover": {
+      "$type": "color",
+      "$value": "{Error.800}"
+    }
+  },
+  "Border": {
+    "default": {
+      "$type": "color",
+      "$value": "{Secondary.700}"
+    },
+    "default-secondary": {
+      "$type": "color",
+      "$value": "{Neutral.500}"
+    },
+    "action": {
+      "$type": "color",
+      "$value": "{Primary.700}"
+    },
+    "action-hover": {
+      "$type": "color",
+      "$value": "{Primary.700}"
+    },
+    "focus": {
+      "$type": "color",
+      "$value": "{Primary.700}"
+    },
+    "sucess": {
+      "$type": "color",
+      "$value": "{Success.400}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{Error.400}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{Warning.400}"
+    },
+    "information": {
+      "$type": "color",
+      "$value": "{Information.400}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{Neutral.400}"
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{Error.700}"
+    }
+  },
+  "Shadow": {
+    "default": {
+      "$type": "color",
+      "$value": "{Secondary.700}"
+    },
+    "action": {
+      "$type": "color",
+      "$value": "{Primary.700}"
+    },
+    "action-hover": {
+      "$type": "color",
+      "$value": "{Primary.200}"
+    },
+    "sucess": {
+      "$type": "color",
+      "$value": "{Success.200}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{Error.200}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{Warning.200}"
+    },
+    "information": {
+      "$type": "color",
+      "$value": "{Information.200}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{Neutral.800}"
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{Error.700}"
+    }
+  },
+  "Text": {
+    "heading": {
+      "$type": "color",
+      "$value": "{Foundation.white}"
+    },
+    "body": {
+      "$type": "color",
+      "$value": "{Primary.50}"
+    },
+    "body-on-card": {
+      "$type": "color",
+      "$value": "{Secondary.300}"
+    },
+    "caption": {
+      "$type": "color",
+      "$value": "{Foundation.white}"
+    },
+    "placeholder": {
+      "$type": "color",
+      "$value": "{Neutral.200}"
+    },
+    "on-action": {
+      "$type": "color",
+      "$value": "{Neutral.500}"
+    },
+    "on-action-hover": {
+      "$type": "color",
+      "$value": "{Neutral.500}"
+    },
+    "action": {
+      "$type": "color",
+      "$value": "{Primary.500}"
+    },
+    "action-hover": {
+      "$type": "color",
+      "$value": "{Primary.200}"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{Success.700}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{Error.400}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{Warning.400}"
+    },
+    "information": {
+      "$type": "color",
+      "$value": "{Information.400}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{Neutral.300}"
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{Neutral.200}"
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{Error.400}"
+    },
+    "danger-hover": {
+      "$type": "color",
+      "$value": "{Error.300}"
+    }
+  },
+  "Icon": {
+    "default": {
+      "$type": "color",
+      "$value": "{Neutral.500}"
+    },
+    "placeholder": {
+      "$type": "color",
+      "$value": "{Foundation.white}"
+    },
+    "on-action": {
+      "$type": "color",
+      "$value": "{Neutral.500}"
+    },
+    "action": {
+      "$type": "color",
+      "$value": "{Primary.500}"
+    },
+    "action-hover": {
+      "$type": "color",
+      "$value": "{Primary.200}"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{Success.700}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{Error.400}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{Warning.400}"
+    },
+    "information": {
+      "$type": "color",
+      "$value": "{Information.400}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{Neutral.300}"
+    }
+  }
+}

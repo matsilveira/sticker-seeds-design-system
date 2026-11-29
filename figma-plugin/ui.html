@@ -1,0 +1,57 @@
+<style>
+  body { font: 13px/1.4 Inter, system-ui, sans-serif; margin: 0; padding: 16px; color: var(--figma-color-text); background: var(--figma-color-bg); }
+  h1 { font-size: 14px; margin: 0 0 4px; }
+  p { margin: 0 0 12px; color: var(--figma-color-text-secondary); }
+  ul { list-style: none; padding: 0; margin: 0 0 16px; }
+  li { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--figma-color-border); }
+  li span small { display: block; color: var(--figma-color-text-secondary); }
+  button { font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--figma-color-border); background: var(--figma-color-bg-secondary); color: var(--figma-color-text); cursor: pointer; }
+  button.primary { width: 100%; padding: 10px; background: var(--figma-color-bg-brand); color: var(--figma-color-text-onbrand); border: none; }
+  .error { color: var(--figma-color-text-danger); }
+</style>
+
+<h1>Export tokens</h1>
+<p>Download the files and replace the ones in the repository's <code>tokens/</code> folder.</p>
+<ul id="list"><li>Reading variables…</li></ul>
+<button class="primary" id="all" disabled>Download all</button>
+
+<script>
+  let files = {};
+
+  function download(name) {
+    const blob = new Blob([JSON.stringify(files[name], null, 2) + '\n'], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+
+  function countTokens(node) {
+    if (node && typeof node === 'object' && '$value' in node) return 1;
+    return Object.values(node || {}).reduce((n, child) => n + (typeof child === 'object' ? countTokens(child) : 0), 0);
+  }
+
+  onmessage = (event) => {
+    const msg = event.data.pluginMessage;
+    const list = document.getElementById('list');
+    if (msg.type === 'error') {
+      list.innerHTML = `<li class="error">${msg.message}</li>`;
+      return;
+    }
+    files = msg.files;
+    list.innerHTML = '';
+    for (const name of Object.keys(files)) {
+      const li = document.createElement('li');
+      li.innerHTML = `<span>${name}<small>${countTokens(files[name])} tokens</small></span>`;
+      const btn = document.createElement('button');
+      btn.textContent = 'Download';
+      btn.onclick = () => download(name);
+      li.appendChild(btn);
+      list.appendChild(li);
+    }
+    const all = document.getElementById('all');
+    all.disabled = false;
+    all.onclick = () => Object.keys(files).forEach((name, i) => setTimeout(() => download(name), i * 300));
+  };
+</script>

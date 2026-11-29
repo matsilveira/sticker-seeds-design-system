@@ -1,0 +1,378 @@
+{
+  "Primary": {
+    "50": {
+      "$type": "color",
+      "$value": "{brand.Fluorescent.50}"
+    },
+    "100": {
+      "$type": "color",
+      "$value": "{brand.Fluorescent.100}"
+    },
+    "200": {
+      "$type": "color",
+      "$value": "{brand.Fluorescent.200}"
+    },
+    "300": {
+      "$type": "color",
+      "$value": "{brand.Fluorescent.300}"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "{brand.Fluorescent.400}"
+    },
+    "500": {
+      "$type": "color",
+      "$value": "{brand.Fluorescent.500}"
+    },
+    "600": {
+      "$type": "color",
+      "$value": "{brand.Fluorescent.600}"
+    },
+    "700": {
+      "$type": "color",
+      "$value": "{brand.Fluorescent.700}"
+    },
+    "800": {
+      "$type": "color",
+      "$value": "{brand.Fluorescent.800}"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "{brand.Fluorescent.900}"
+    }
+  },
+  "Secondary": {
+    "50": {
+      "$type": "color",
+      "$value": "{brand.Brown.50}"
+    },
+    "100": {
+      "$type": "color",
+      "$value": "{brand.Brown.100}"
+    },
+    "200": {
+      "$type": "color",
+      "$value": "{brand.Brown.200}"
+    },
+    "300": {
+      "$type": "color",
+      "$value": "{brand.Brown.300}"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "{brand.Brown.400}"
+    },
+    "500": {
+      "$type": "color",
+      "$value": "{brand.Brown.500}"
+    },
+    "600": {
+      "$type": "color",
+      "$value": "{brand.Brown.600}"
+    },
+    "700": {
+      "$type": "color",
+      "$value": "{brand.Brown.700}"
+    },
+    "800": {
+      "$type": "color",
+      "$value": "{brand.Brown.800}"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "{brand.Brown.900}"
+    }
+  },
+  "Neutral": {
+    "50": {
+      "$type": "color",
+      "$value": "{brand.Dark Green.50}"
+    },
+    "100": {
+      "$type": "color",
+      "$value": "{brand.Dark Green.100}"
+    },
+    "200": {
+      "$type": "color",
+      "$value": "{brand.Dark Green.200}"
+    },
+    "300": {
+      "$type": "color",
+      "$value": "{brand.Dark Green.300}"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "{brand.Dark Green.400}"
+    },
+    "500": {
+      "$type": "color",
+      "$value": "{brand.Dark Green.500}"
+    },
+    "600": {
+      "$type": "color",
+      "$value": "{brand.Dark Green.600}"
+    },
+    "700": {
+      "$type": "color",
+      "$value": "{brand.Dark Green.700}"
+    },
+    "800": {
+      "$type": "color",
+      "$value": "{brand.Dark Green.800}"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "{brand.Dark Green.900}"
+    }
+  },
+  "Success": {
+    "50": {
+      "$type": "color",
+      "$value": "{brand.Green.50}"
+    },
+    "100": {
+      "$type": "color",
+      "$value": "{brand.Green.100}"
+    },
+    "200": {
+      "$type": "color",
+      "$value": "{brand.Green.200}"
+    },
+    "300": {
+      "$type": "color",
+      "$value": "{brand.Green.300}"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "{brand.Green.400}"
+    },
+    "500": {
+      "$type": "color",
+      "$value": "{brand.Green.500}"
+    },
+    "600": {
+      "$type": "color",
+      "$value": "{brand.Green.600}"
+    },
+    "700": {
+      "$type": "color",
+      "$value": "{brand.Green.700}"
+    },
+    "800": {
+      "$type": "color",
+      "$value": "{brand.Green.800}"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "{brand.Green.900}"
+    }
+  },
+  "Error": {
+    "50": {
+      "$type": "color",
+      "$value": "{brand.Red.50}"
+    },
+    "100": {
+      "$type": "color",
+      "$value": "{brand.Red.100}"
+    },
+    "200": {
+      "$type": "color",
+      "$value": "{brand.Red.200}"
+    },
+    "300": {
+      "$type": "color",
+      "$value": "{brand.Red.300}"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "{brand.Red.400}"
+    },
+    "500": {
+      "$type": "color",
+      "$value": "{brand.Red.500}"
+    },
+    "600": {
+      "$type": "color",
+      "$value": "{brand.Red.600}"
+    },
+    "700": {
+      "$type": "color",
+      "$value": "{brand.Red.700}"
+    },
+    "800": {
+      "$type": "color",
+      "$value": "{brand.Red.800}"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "{brand.Red.900}"
+    }
+  },
+  "Warning": {
+    "50": {
+      "$type": "color",
+      "$value": "{brand.Yellow.50}"
+    },
+    "100": {
+      "$type": "color",
+      "$value": "{brand.Yellow.100}"
+    },
+    "200": {
+      "$type": "color",
+      "$value": "{brand.Yellow.200}"
+    },
+    "300": {
+      "$type": "color",
+      "$value": "{brand.Yellow.300}"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "{brand.Yellow.400}"
+    },
+    "500": {
+      "$type": "color",
+      "$value": "{brand.Yellow.500}"
+    },
+    "600": {
+      "$type": "color",
+      "$value": "{brand.Yellow.600}"
+    },
+    "700": {
+      "$type": "color",
+      "$value": "{brand.Yellow.700}"
+    },
+    "800": {
+      "$type": "color",
+      "$value": "{brand.Yellow.800}"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "{brand.Yellow.900}"
+    }
+  },
+  "Information": {
+    "50": {
+      "$type": "color",
+      "$value": "{brand.Blue.50}"
+    },
+    "100": {
+      "$type": "color",
+      "$value": "{brand.Blue.100}"
+    },
+    "200": {
+      "$type": "color",
+      "$value": "{brand.Blue.200}"
+    },
+    "300": {
+      "$type": "color",
+      "$value": "{brand.Blue.300}"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "{brand.Blue.400}"
+    },
+    "500": {
+      "$type": "color",
+      "$value": "{brand.Blue.500}"
+    },
+    "600": {
+      "$type": "color",
+      "$value": "{brand.Blue.600}"
+    },
+    "700": {
+      "$type": "color",
+      "$value": "{brand.Blue.700}"
+    },
+    "800": {
+      "$type": "color",
+      "$value": "{brand.Blue.800}"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "{brand.Blue.900}"
+    }
+  },
+  "Foundation": {
+    "black": {
+      "$type": "color",
+      "$value": "{brand.Foundation.black}"
+    },
+    "white": {
+      "$type": "color",
+      "$value": "{brand.Foundation.white}"
+    }
+  },
+  "Font family": {
+    "Heading": {
+      "$type": "fontFamily",
+      "$value": "Poppins"
+    },
+    "Body": {
+      "$type": "fontFamily",
+      "$value": "Poppins"
+    }
+  },
+  "Border width": {
+    "none": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      }
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1,
+        "unit": "px"
+      }
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      }
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      }
+    }
+  },
+  "Border radius": {
+    "none": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      }
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "{brand.Scale.100}"
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "{brand.Scale.300}"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "{brand.Scale.400}"
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "{brand.Scale.200}"
+    },
+    "full": {
+      "$type": "dimension",
+      "$value": {
+        "value": 9999,
+        "unit": "px"
+      }
+    }
+  }
+}
