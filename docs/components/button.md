@@ -4,6 +4,8 @@ Triggers an action. The label says what happens when it is pressed.
 
 ![Button variants](../images/button.png)
 
+*Columns: `default`, `hover`, `focus`, `disabled`. Rows, in `lg`, `md` and `sm`: `default`, `secondary`, `outline`, `ghost`, `destructive`.*
+
 ## When to use
 
 | Type | Use it for | In app-ss |

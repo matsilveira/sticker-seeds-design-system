@@ -4,6 +4,8 @@ Labels an item with a short piece of information: a category, a status or an ID.
 
 ![Tag variants](../images/tag.png)
 
+*Columns: `default`, `neutral`, `success`, `warning`, `danger`, `violet`, `orange`, `pink`, `blue`, `militar`. Rows: `default`, `active`, `hover`, `copied`, `disabled`.*
+
 ## When to use
 
 | Tone | Use it for | In app-ss |
@@ -41,7 +43,7 @@ Labels an item with a short piece of information: a category, a status or an ID.
 
 | State | What changes |
 | --- | --- |
-| `active` | Dark surface; the tone moves to the border and, for semantic tones, the text |
+| `active` | The background is removed; the tone moves to the border and, for semantic tones, the text |
 | `hover` | The label is replaced by a clipboard icon: the tag can be copied |
 | `copied` | The clipboard becomes a check |
 | `disabled` | Looks the same in every tone |
