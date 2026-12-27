@@ -22,9 +22,8 @@ Turns one option on or off, or selects rows.
 
 ## Tokens
 
-| Part | Token |
-| --- | --- |
-| Gap | `Scale/100` (4) |
-| Text style | `Label/sm` |
-
-Heights: `lg` 24, `md` 20, `sm` 16.
+| | `lg` | `md` | `sm` |
+| --- | --- | --- | --- |
+| Height | 24 | 20 | 16 |
+| Gap | `Scale/200` (8) | `Scale/200` (8) | `Scale/100` (4) |
+| Text style | `Label/lg` | `Label/md` | `Label/sm` |

@@ -29,15 +29,15 @@ The base of every text input, plus the pieces built on it: `Input`, `Input / Num
 
 ## Tokens
 
-| Part | Token |
-| --- | --- |
-| Padding, vertical | `Scale/200` (8) |
-| Padding, horizontal | `Scale/300` (12) |
-| Gap | `Scale/200` (8) |
-| Radius | `Border radius/lg` (12) |
-| Text style | `Body/sm` |
-
-Heights: `lg` 48, `md` 36, `sm` 32.
+| | `lg` | `md` | `sm` |
+| --- | --- | --- | --- |
+| Height | 48 | 36 | 32 |
+| Padding, vertical | `Scale/300` (12) | `Scale/200` (8) | `Scale/200` (8) |
+| Padding, horizontal | `Scale/400` (16) | `Scale/400` (16) | `Scale/300` (12) |
+| Gap | `Scale/300` (12) | `Scale/200` (8) | `Scale/200` (8) |
+| Radius | `Border radius/xl` (16) | `Border radius/lg` (12) | `Border radius/lg` (12) |
+| Text style | `Body/lg` | `Body/md` | `Body/sm` |
+| Icon | 20 | 16 | 14 |
 
 | State | Filled | Error | Surface | Border | Text |
 | --- | --- | --- | --- | --- | --- |
@@ -46,16 +46,16 @@ Heights: `lg` 48, `md` 36, `sm` 32.
 | `focus` | `false` | `false` | `Surface/input` | `Border/focus` | `Text/placeholder` |
 | `disabled` | `false` | `false` | `Surface/disabled` | `Border/disabled` | `Text/disabled` |
 | `default` | `true` | `false` | `Surface/input` | `Border/default-secondary` | `Text/heading` |
-| `hover` | `true` | `false` | `Surface/input` | `Border/action-hover` | `Text/body` |
-| `focus` | `true` | `false` | `Surface/input` | `Border/focus` | `Text/body` |
+| `hover` | `true` | `false` | `Surface/input` | `Border/action-hover` | `Text/heading` |
+| `focus` | `true` | `false` | `Surface/input` | `Border/focus` | `Text/heading` |
 | `disabled` | `true` | `false` | `Surface/disabled` | `Border/disabled` | `Text/disabled` |
 | `default` | `false` | `true` | `Surface/input` | `Border/error` | `Text/placeholder` |
 | `hover` | `false` | `true` | `Surface/input` | `Border/error` | `Text/placeholder` |
 | `focus` | `false` | `true` | `Surface/input` | `Border/error` | `Text/placeholder` |
 | `disabled` | `false` | `true` | `Surface/disabled` | `Border/disabled` | `Text/disabled` |
-| `default` | `true` | `true` | `Surface/input` | `Border/error` | `Text/body` |
-| `hover` | `true` | `true` | `Surface/input` | `Border/error` | `Text/body` |
-| `focus` | `true` | `true` | `Surface/input` | `Border/error` | `Text/body` |
+| `default` | `true` | `true` | `Surface/input` | `Border/error` | `Text/heading` |
+| `hover` | `true` | `true` | `Surface/input` | `Border/error` | `Text/heading` |
+| `focus` | `true` | `true` | `Surface/input` | `Border/error` | `Text/heading` |
 | `disabled` | `true` | `true` | `Surface/disabled` | `Border/disabled` | `Text/disabled` |
 
 ## Input
@@ -119,13 +119,15 @@ Heights: `lg` 48, `md` 36, `sm` 32.
 
 ### Tokens
 
-| Part | Token |
-| --- | --- |
-| Gap | `Scale/200` (8) |
-| Text style | `Caption/md` |
+| | `lg` | `md` | `sm` |
+| --- | --- | --- | --- |
+| Height | 24 | 20 | 16 |
+| Gap | `Scale/200` (8) | `Scale/200` (8) | `Scale/200` (8) |
+| Text style | `Label/lg` | `Label/md` | `Caption/md` |
+| Icon | 24 | 20 | 16 |
 
 ## Design decisions
 
-**A filled field changes its text, not its border.** The border is reserved for hover, focus and error, so a form full of data stays calm and an error stands out.
+**A filled field changes its text, not its border.** The text keeps the heading color in `hover` and `focus`, so a value never fades while the user works on it. The border is reserved for hover, focus and error, so a form full of data stays calm and an error stands out.
 
 **Required fields are marked on the label.** `Required` adds a red asterisk, so the field itself keeps the same look.

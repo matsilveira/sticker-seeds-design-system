@@ -109,9 +109,11 @@ The same button without a label, for actions the icon explains on its own, such 
 
 ### Tokens
 
-| Part | Token |
-| --- | --- |
-| Padding, vertical | `Scale/300` (12) |
-| Padding, horizontal | `Scale/300` (12) |
-| Gap | `Scale/300` (12) |
-| Radius | `Border radius/xl` (16) |
+| | `lg` | `md` | `sm` |
+| --- | --- | --- | --- |
+| Height and width | 48 | 36 | 32 |
+| Padding | `Scale/300` (12) | `Scale/200` (8) | `Scale/200` (8) |
+| Radius | `Border radius/xl` (16) | `Border radius/lg` (12) | `Border radius/md` (8) |
+| Icon | 24 | 20 | 16 |
+
+The colors of each type are the same as in Button.
