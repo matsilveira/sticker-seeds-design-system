@@ -1,6 +1,6 @@
 # Sticker Seeds Design System
 
-Design tokens and (soon) UI components for [Sticker Seeds](https://stickerseeds.es) — the customer-facing site and the internal operations app (app-ss).
+Design tokens, component documentation and (soon) UI components for [Sticker Seeds](https://stickerseeds.es) — the customer-facing site and the internal operations app (app-ss).
 
 Figma is the source of truth for design decisions. This repository turns them into code.
 
@@ -20,7 +20,7 @@ Three layers, each one only referencing the layer below it:
 |---|---|---|---|
 | **Brand** (primitives) | `brand.tokens.json` | `brand.Dark Green.700`, `brand.Scale.400` | Other tokens only, plus spacing |
 | **Alias** (palette roles + radius, border, font) | `alias.tokens.json` | `Neutral.700`, `Border radius.lg` | Semantic tokens and components |
-| **Semantic** (intent) | `semantic.tokens.json` | `Surface.disabled`, `Text.danger` | Components |
+| **Semantic** (intent) | `semantic.light.tokens.json`, `semantic.dark.tokens.json` | `Surface.disabled`, `Text.danger` | Components |
 | **Responsive** (desktop / mobile) | `responsive.*.tokens.json` | `H1.font size` | Typography |
 
 Rules of thumb:
@@ -44,7 +44,28 @@ Rules of thumb:
 }
 ```
 
+Light is the default theme. Add `data-theme="dark"` to an element to switch it and everything inside it. That is how the app-ss sidebar stays dark while the rest of the app is light:
+
+```html
+<nav data-theme="dark">…</nav>
+```
+
 Mobile values (the `responsive` collection) switch automatically below 767px.
+
+## Documentation
+
+- [Conventions](docs/conventions.md): how things are named, and why
+- [Typography](docs/typography.md)
+- Components:
+
+| Group | Components |
+|---|---|
+| Actions | [Button](docs/components/button.md) |
+| Inputs | [Field](docs/components/field.md) · [Select](docs/components/select.md) · [Search bar](docs/components/search-bar.md) · [Checkbox](docs/components/checkbox.md) · [Segmented control](docs/components/segmented-control.md) · [Upload](docs/components/upload.md) · [Date filter](docs/components/date-filter.md) |
+| Cards | [KPI card](docs/components/kpi-card.md) · [Chart card](docs/components/chart-card.md) · [Expandable card](docs/components/expandable-card.md) · [Diagnostic card](docs/components/diagnostic-card.md) · [Order card](docs/components/order-card.md) |
+| Data | [Table](docs/components/table.md) · [Kanban](docs/components/kanban.md) · [Tag](docs/components/tag.md) |
+| Navigation | [Sidebar](docs/components/sidebar.md) · [Tabs](docs/components/tabs.md) · [Toolbar](docs/components/toolbar.md) |
+| Foundations | [Icon](docs/components/icon.md) |
 
 ## Updating tokens after a change in Figma
 
@@ -63,6 +84,7 @@ To build locally instead: `npm install` then `npm run tokens`.
 ```
 tokens/            DTCG token files (exported from Figma — don't edit by hand)
 build/             generated CSS and JS (committed by CI — don't edit by hand)
+docs/              conventions, typography and one file per component family
 scripts/           build-tokens.mjs (Style Dictionary config)
 figma-plugin/      development plugin that exports the tokens
 src/               React playground for components (in progress)
@@ -72,6 +94,8 @@ src/               React playground for components (in progress)
 
 - [x] Tokens: brand, alias, semantic, responsive
 - [x] Token pipeline: Figma → DTCG JSON → CSS/JS, automated with GitHub Actions
+- [x] Light and dark themes
+- [x] Component documentation
 - [ ] Typography styles as composite tokens
 - [ ] Components in React (Button first: types × states × sizes lg/md/sm)
 - [ ] Consume the tokens in app-ss
