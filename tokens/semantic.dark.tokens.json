@@ -12,6 +12,15 @@
       "$type": "color",
       "$value": "{Neutral.700}"
     },
+    "container": {
+      "$type": "color",
+      "$value": "{Neutral.800}"
+    },
+    "hover": {
+      "$type": "color",
+      "$value": "{Neutral.600}",
+      "$description": "Hover background for neutral rows: nav items, table rows, dropdown options. Distinct from action-hover (CTA)."
+    },
     "action": {
       "$type": "color",
       "$value": "{Primary.500}"
@@ -48,10 +57,6 @@
       "$type": "color",
       "$value": "{Neutral.700}"
     },
-    "container": {
-      "$type": "color",
-      "$value": "{Neutral.800}"
-    },
     "danger": {
       "$type": "color",
       "$value": "{Error.900}"
@@ -59,6 +64,52 @@
     "danger-hover": {
       "$type": "color",
       "$value": "{Error.800}"
+    },
+    "input": {
+      "$type": "color",
+      "$value": "{Neutral.600}"
+    },
+    "chart-1": {
+      "$type": "color",
+      "$value": "{Primary.500}",
+      "$description": "Data-visualisation fill (bars). Light uses a darker step so bars reach 3:1 contrast on white."
+    },
+    "chart-2": {
+      "$type": "color",
+      "$value": "{brand.Brown.600}",
+      "$description": "Second data series fill (e.g. orders). Brown/600 reaches 3:1 on white and 6:1 on dark."
+    },
+    "chart-3": {
+      "$type": "color",
+      "$value": "{brand.Blue.700}",
+      "$description": "Third categorical chart colour (4.1:1 on white, 4.6:1 on dark)."
+    },
+    "chart-4": {
+      "$type": "color",
+      "$value": "{brand.Yellow.600}",
+      "$description": "Fourth categorical chart colour (3.2:1 on white, 6:1 on dark). Not a warning state."
+    },
+    "chart-other": {
+      "$type": "color",
+      "$value": "{brand.Dark Green.300}",
+      "$description": "Neutral \"Otros\" slice/bar for grouped small categories."
+    },
+    "selected": {
+      "$type": "color",
+      "$value": "{brand.Fluorescent.900}"
+    },
+    "chart-5": {
+      "$type": "color",
+      "$value": "{brand.Purple.600}"
+    },
+    "chart-6": {
+      "$type": "color",
+      "$value": "{brand.Pink.600}"
+    },
+    "action-subtle": {
+      "$type": "color",
+      "$value": "{Neutral.700}",
+      "$description": "Background of secondary actions."
     }
   },
   "Border": {
@@ -82,7 +133,7 @@
       "$type": "color",
       "$value": "{Primary.700}"
     },
-    "sucess": {
+    "success": {
       "$type": "color",
       "$value": "{Success.400}"
     },
@@ -105,6 +156,11 @@
     "danger": {
       "$type": "color",
       "$value": "{Error.700}"
+    },
+    "subtle": {
+      "$type": "color",
+      "$value": "{Neutral.500}",
+      "$description": "Decorative hairlines: chart gridlines, table dividers. Not for control borders (use Border/default-secondary)."
     }
   },
   "Shadow": {
@@ -120,7 +176,7 @@
       "$type": "color",
       "$value": "{Primary.200}"
     },
-    "sucess": {
+    "success": {
       "$type": "color",
       "$value": "{Success.200}"
     },
@@ -152,11 +208,15 @@
     },
     "body": {
       "$type": "color",
-      "$value": "{Primary.50}"
+      "$value": "{Neutral.50}"
     },
     "body-on-card": {
       "$type": "color",
       "$value": "{Secondary.300}"
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{Neutral.200}"
     },
     "caption": {
       "$type": "color",
@@ -168,7 +228,7 @@
     },
     "on-action": {
       "$type": "color",
-      "$value": "{Neutral.500}"
+      "$value": "{Primary.900}"
     },
     "on-action-hover": {
       "$type": "color",
@@ -184,7 +244,7 @@
     },
     "success": {
       "$type": "color",
-      "$value": "{Success.700}"
+      "$value": "{Success.400}"
     },
     "error": {
       "$type": "color",
@@ -202,10 +262,6 @@
       "$type": "color",
       "$value": "{Neutral.300}"
     },
-    "secondary": {
-      "$type": "color",
-      "$value": "{Neutral.200}"
-    },
     "danger": {
       "$type": "color",
       "$value": "{Error.400}"
@@ -218,11 +274,11 @@
   "Icon": {
     "default": {
       "$type": "color",
-      "$value": "{Neutral.500}"
+      "$value": "{brand.Foundation.white}"
     },
     "placeholder": {
       "$type": "color",
-      "$value": "{Foundation.white}"
+      "$value": "{Neutral.300}"
     },
     "on-action": {
       "$type": "color",
@@ -255,6 +311,18 @@
     "disabled": {
       "$type": "color",
       "$value": "{Neutral.300}"
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{Error.400}"
+    },
+    "danger-hover": {
+      "$type": "color",
+      "$value": "{Error.300}"
+    },
+    "body": {
+      "$type": "color",
+      "$value": "{Neutral.50}"
     }
   }
 }

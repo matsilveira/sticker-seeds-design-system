@@ -979,6 +979,34 @@
           "unit": "px"
         }
       }
+    },
+    "Purple": {
+      "600": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6471,
+            0.5451,
+            0.8784
+          ],
+          "hex": "#a58be0"
+        }
+      }
+    },
+    "Pink": {
+      "600": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.902,
+            0.5412,
+            0.6588
+          ],
+          "hex": "#e68aa8"
+        }
+      }
     }
   }
 }

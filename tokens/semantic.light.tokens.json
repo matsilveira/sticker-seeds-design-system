@@ -1,0 +1,328 @@
+{
+  "Surface": {
+    "page": {
+      "$type": "color",
+      "$value": "{Neutral.50}"
+    },
+    "default": {
+      "$type": "color",
+      "$value": "{Secondary.100}"
+    },
+    "default-secondary": {
+      "$type": "color",
+      "$value": "{Foundation.white}"
+    },
+    "container": {
+      "$type": "color",
+      "$value": "{Foundation.white}"
+    },
+    "hover": {
+      "$type": "color",
+      "$value": "{Neutral.50}",
+      "$description": "Hover background for neutral rows: nav items, table rows, dropdown options. Distinct from action-hover (CTA)."
+    },
+    "action": {
+      "$type": "color",
+      "$value": "{Primary.500}"
+    },
+    "action-hover": {
+      "$type": "color",
+      "$value": "{Primary.600}"
+    },
+    "action-hover-light": {
+      "$type": "color",
+      "$value": "{Primary.200}"
+    },
+    "active": {
+      "$type": "color",
+      "$value": "{Primary.300}"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{Success.50}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{Error.50}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{Warning.50}"
+    },
+    "information": {
+      "$type": "color",
+      "$value": "{Information.50}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{Neutral.50}"
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{Error.50}"
+    },
+    "danger-hover": {
+      "$type": "color",
+      "$value": "{Error.100}"
+    },
+    "input": {
+      "$type": "color",
+      "$value": "{Foundation.white}"
+    },
+    "chart-1": {
+      "$type": "color",
+      "$value": "{Primary.700}",
+      "$description": "Data-visualisation fill (bars). Light uses a darker step so bars reach 3:1 contrast on white."
+    },
+    "chart-2": {
+      "$type": "color",
+      "$value": "{brand.Brown.600}",
+      "$description": "Second data series fill (e.g. orders). Brown/600 reaches 3:1 on white and 6:1 on dark."
+    },
+    "chart-3": {
+      "$type": "color",
+      "$value": "{brand.Blue.700}",
+      "$description": "Third categorical chart colour (4.1:1 on white, 4.6:1 on dark)."
+    },
+    "chart-4": {
+      "$type": "color",
+      "$value": "{brand.Yellow.600}",
+      "$description": "Fourth categorical chart colour (3.2:1 on white, 6:1 on dark). Not a warning state."
+    },
+    "chart-other": {
+      "$type": "color",
+      "$value": "{brand.Dark Green.300}",
+      "$description": "Neutral \"Otros\" slice/bar for grouped small categories."
+    },
+    "selected": {
+      "$type": "color",
+      "$value": "{brand.Fluorescent.200}"
+    },
+    "chart-5": {
+      "$type": "color",
+      "$value": "{brand.Purple.600}"
+    },
+    "chart-6": {
+      "$type": "color",
+      "$value": "{brand.Pink.600}"
+    },
+    "action-subtle": {
+      "$type": "color",
+      "$value": "{Primary.100}",
+      "$description": "Background of secondary actions."
+    }
+  },
+  "Border": {
+    "default": {
+      "$type": "color",
+      "$value": "{Secondary.400}"
+    },
+    "default-secondary": {
+      "$type": "color",
+      "$value": "{Neutral.300}"
+    },
+    "action": {
+      "$type": "color",
+      "$value": "{Primary.800}"
+    },
+    "action-hover": {
+      "$type": "color",
+      "$value": "{Primary.800}"
+    },
+    "focus": {
+      "$type": "color",
+      "$value": "{Primary.800}"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{Success.600}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{Error.600}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{Warning.600}"
+    },
+    "information": {
+      "$type": "color",
+      "$value": "{Information.700}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{Neutral.100}"
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{Error.600}"
+    },
+    "subtle": {
+      "$type": "color",
+      "$value": "{Neutral.100}",
+      "$description": "Decorative hairlines: chart gridlines, table dividers. Not for control borders (use Border/default-secondary)."
+    }
+  },
+  "Shadow": {
+    "default": {
+      "$type": "color",
+      "$value": "{Secondary.300}"
+    },
+    "action": {
+      "$type": "color",
+      "$value": "{Primary.700}"
+    },
+    "action-hover": {
+      "$type": "color",
+      "$value": "{Primary.800}"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{Success.300}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{Error.300}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{Warning.300}"
+    },
+    "information": {
+      "$type": "color",
+      "$value": "{Information.300}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{Neutral.100}"
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{Error.700}"
+    }
+  },
+  "Text": {
+    "heading": {
+      "$type": "color",
+      "$value": "{brand.Foundation.black}"
+    },
+    "body": {
+      "$type": "color",
+      "$value": "{Neutral.400}"
+    },
+    "body-on-card": {
+      "$type": "color",
+      "$value": "{Secondary.800}"
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{Neutral.300}"
+    },
+    "caption": {
+      "$type": "color",
+      "$value": "{Neutral.400}"
+    },
+    "placeholder": {
+      "$type": "color",
+      "$value": "{Neutral.200}"
+    },
+    "on-action": {
+      "$type": "color",
+      "$value": "{Neutral.900}"
+    },
+    "on-action-hover": {
+      "$type": "color",
+      "$value": "{Neutral.500}"
+    },
+    "action": {
+      "$type": "color",
+      "$value": "{Primary.800}"
+    },
+    "action-hover": {
+      "$type": "color",
+      "$value": "{Primary.900}"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{Success.600}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{Error.600}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{Warning.700}"
+    },
+    "information": {
+      "$type": "color",
+      "$value": "{Information.800}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{Neutral.200}"
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{Error.600}"
+    },
+    "danger-hover": {
+      "$type": "color",
+      "$value": "{Error.700}"
+    }
+  },
+  "Icon": {
+    "default": {
+      "$type": "color",
+      "$value": "{brand.Foundation.black}"
+    },
+    "placeholder": {
+      "$type": "color",
+      "$value": "{Neutral.100}"
+    },
+    "on-action": {
+      "$type": "color",
+      "$value": "{Neutral.500}"
+    },
+    "action": {
+      "$type": "color",
+      "$value": "{Primary.800}"
+    },
+    "action-hover": {
+      "$type": "color",
+      "$value": "{Primary.900}"
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{Success.700}"
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{Error.600}"
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{Warning.700}"
+    },
+    "information": {
+      "$type": "color",
+      "$value": "{Information.700}"
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{Neutral.200}"
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{Error.600}"
+    },
+    "danger-hover": {
+      "$type": "color",
+      "$value": "{Error.700}"
+    },
+    "body": {
+      "$type": "color",
+      "$value": "{Neutral.300}"
+    }
+  }
+}
