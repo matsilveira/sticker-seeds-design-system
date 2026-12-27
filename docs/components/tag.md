@@ -75,6 +75,7 @@ Labels an item with a short piece of information: a category, a status or an ID.
 | `pink` | `Surface/chart-6` | none | `Text/heading` |
 | `militar` | `Surface/chart-other` | none | `Text/heading` |
 
+- **The icon** always takes the color of the text, so it stays visible in every tone.
 - **Active** uses `Surface/default-secondary` in every tone.
 - **Disabled** uses `Surface/disabled`, `Border/disabled` and `Text/disabled`.
 
@@ -112,13 +113,13 @@ Labels a product on a kanban card. The number points to the chart palette, not t
 
 ### Tokens
 
-| Part | Token |
-| --- | --- |
-| Padding, vertical | `Scale/100` (4) |
-| Padding, horizontal | `Scale/100` (4) |
-| Gap | `Scale/100` (4) |
-| Radius | `Border radius/sm` (4) |
-| Text style | `Caption/sm` |
+| | `lg` | `md` | `sm` |
+| --- | --- | --- | --- |
+| Height | 28 | 24 | 24 |
+| Padding, vertical | `Scale/100` (4) | `Scale/100` (4) | `Scale/100` (4) |
+| Padding, horizontal | `Scale/200` (8) | `Scale/200` (8) | `Scale/100` (4) |
+| Radius | `Border radius/md` (8) | `Border radius/sm` (4) | `Border radius/sm` (4) |
+| Text style | `Caption/lg` | `Caption/md` | `Caption/sm` |
 
 | Color | Surface | Border | Text |
 | --- | --- | --- | --- |
@@ -143,13 +144,14 @@ Shows how long an order has been waiting.
 
 ### Tokens
 
-| Part | Token |
-| --- | --- |
-| Padding, vertical | `Scale/100` (4) |
-| Padding, horizontal | `Scale/100` (4) |
-| Gap | `Scale/100` (4) |
-| Radius | `Border radius/sm` (4) |
-| Text style | `Caption/sm` |
+| | `lg` | `md` | `sm` |
+| --- | --- | --- | --- |
+| Height | 28 | 24 | 24 |
+| Padding | `Scale/100` (4) | `Scale/100` (4) | `Scale/100` (4) |
+| Gap | `Scale/100` (4) | `Scale/100` (4) | `Scale/100` (4) |
+| Radius | `Border radius/md` (8) | `Border radius/sm` (4) | `Border radius/sm` (4) |
+| Text style | `Caption/lg` | `Caption/md` | `Caption/sm` |
+| Icon | 16 | 14 | 12 |
 
 | Age | Surface | Border | Text |
 | --- | --- | --- | --- |

@@ -55,4 +55,4 @@ Switches between a few fixed options, all visible at once.
 | `warning` | `Surface/warning` | `Border/warning` | `Text/warning` |
 | `danger` | `Surface/error` | `Border/danger` | `Text/danger` |
 | `disabled` | none | none | `Text/disabled` |
-| `selected` | `Surface/selected` | `Border/action` | `Text/on-action` |
+| `selected` | `Surface/selected` | `Border/action` | `Text/heading` |
